@@ -1,6 +1,5 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
-import { Room, RoomEvent, RemoteParticipant, TrackPublication } from 'livekit-client';
-import { setLogLevel, LogLevel, RoomEvent } from 'livekit-client';
+import { Room, RoomEvent, RemoteParticipant, TrackPublication, setLogLevel, LogLevel } from 'livekit-client';
 
 export type SegmentStatus = 'queued' | 'speaking' | 'completed';
 
